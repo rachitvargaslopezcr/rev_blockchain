@@ -1,0 +1,10 @@
+shiny
+pandas
+openpyxl
+requests
+python-dotenv
+joblib
+tqdm
+urllib3
+uvicorn
+xlsxwriter
